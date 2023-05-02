@@ -1,5 +1,3 @@
-Welcome to the nginx-k8s-loadbalancer wiki!
-
 
 # Why is getting Users to my Kubernetes Apps so difficult ?
 
@@ -28,7 +26,7 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 <br/>
 
-![NGINX](nginx-icon.png) | ![NKL](nkl-logo.png)|  ![Kubernetes](kubernetes-icon.png) | ![NIC](nginx-ingress-icon.png)
+![NGINX](/docs/media/nginx-icon.png) | ![NKL](nkl-logo.png)|  ![Kubernetes](kubernetes-icon.png) | ![NIC](nginx-ingress-icon.png)
 --- | --- | --- | ---
 
 <br/>
