@@ -25,8 +25,8 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 >## We call it NKL, (pronounced nickel), the  NGINX Kubernetes Loadbalancer. Let's take a deeper look.
 
 <br/>
-https://github.com/nginxinc/nginx-k8s-loadbalancer-internal/blob/main/blog/nginx-icon.png
-![NGINX](../docs/media/nginx-icon.png) | ![NKL](nkl-logo.png)|  ![Kubernetes](kubernetes-icon.png) | ![NIC](nginx-ingress-icon.png)
+
+![NGINX](![](https://github.com/nginxinc/nginx-k8s-loadbalancer-internal/blob/main/blog/nginx-icon.png)) | ![NKL](nkl-logo.png)|  ![Kubernetes](kubernetes-icon.png) | ![NIC](nginx-ingress-icon.png)
 --- | --- | --- | ---
 
 <br/>
