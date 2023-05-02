@@ -26,6 +26,8 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 <br/>
 
+![](https://github.com/nginxinc/nginx-k8s-loadbalancer-internal/blob/main/blog/nginx-icon.png)
+
 ![NGINX](nginx-icon.png) | ![NKL](nkl-logo.png)|  ![Kubernetes](kubernetes-icon.png) | ![NIC](nginx-ingress-icon.png)
 --- | --- | --- | ---
 
