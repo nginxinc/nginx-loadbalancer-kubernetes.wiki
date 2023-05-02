@@ -49,7 +49,7 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 ### Snapshot of NKL in action:
 
-![NKL Runtime](nkl-stream-add-loadbalancer.png)
+![](https://github.com/nginxinc/nginx-k8s-loadbalancer-internal/blob/main/blog/nkl-stream-add-loadbalancer.png)
 
 - Orange is the Service Type Loadbalancer for nginx-ingress
 - Red is the EXTERNAL-IP info, the NGINX Plus LoadBalancer Servers
@@ -60,7 +60,7 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 <br/>
 
-The NKL Controller's Source Code is available as open source (under the Apache 2.0 license). All the installation instructions are available in the GitHub repo.  We tried to provide all the details you need to deploy and test NKL.
+The NKL Controller's Source Code is available as open source (under the Apache 2.0 license). All the installation instructions are available in this GitHub repo.  We tried to provide all the details you need to deploy and test NKL.
 
 So, if you are frustrated with networking challenges at the edge of your Kubernetes Cluster, take NKL for a spin. Please let us know what you think. We'd really like to how it worked for you and what could be better. Drop us a comment in the repo, or chat with us on the NGINX Community Slack.
 
@@ -70,7 +70,7 @@ So, if you are frustrated with networking challenges at the edge of your Kuberne
 
 <br/>
 
-- NKL Introduction Blog
+- NKL Introduction
 - Chris Akker, Steve Wagner, May 2023
 
 <br/>
