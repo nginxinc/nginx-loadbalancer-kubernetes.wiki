@@ -22,6 +22,9 @@ In order to expose your apps and services outside the cluster, your network team
 <br/>
 
 Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ingress Controller, and automatically updates an external NGINX Server used for loadbalancing.  Being very straightforward in its design, it's simple to install and operate. 
+
+<br/>
+
 >## We call it NKL, (pronounced nickel), the  NGINX Kubernetes Loadbalancer. Let's take a deeper look.
 
 <br/>
