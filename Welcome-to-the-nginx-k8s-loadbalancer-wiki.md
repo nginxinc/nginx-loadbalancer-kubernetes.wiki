@@ -67,7 +67,7 @@ The NKL Controller's Source Code is available as open source (under the Apache 2
 
 So, if you are frustrated with networking challenges at the edge of your Kubernetes Cluster, take NKL for a spin. Please let us know what you think. We'd really like to how it worked for you and what could be better. Drop us a comment in the repo, or chat with us on the NGINX Community Slack.
 
-- Nginxinc GitHub Repo:  https://github.com/nginxinc/nginx-k8s-loadbalancer
+- NGINX NKL GitHub Repo:  https://github.com/nginxinc/nginx-k8s-loadbalancer
 - NGINX Community Slack:  https://community.nginx.org/joinslack
 - NGINX.org:  https://nginx.org/<br/>
 
