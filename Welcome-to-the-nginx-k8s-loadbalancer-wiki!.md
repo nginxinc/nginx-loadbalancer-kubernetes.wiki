@@ -1,7 +1,7 @@
 
 # Why is getting Users to my Kubernetes Apps so difficult ?
 
-You are a modern app developer, you use a collection of open source and maybe some commercial tools to write, test, deploy, and manage new apps and containers.  You have chosen Kubernetes (K8s) to run these containers and pods in dev, test, staging, and production environments.  You're  bought into the architectures and concepts of Microservices, the CNCF Foundation, and other modern industry standards.
+You are a modern app developer, you use a collection of open source and maybe some commercial tools to write, test, deploy, and manage new apps and containers.  You have chosen Kubernetes (K8s) to run these containers and pods in dev, test, staging, and production environments.  You've  bought into the architectures and concepts of Microservices, the CNCF Foundation, and other modern industry standards.
 
 <br/>
 
@@ -9,7 +9,7 @@ Kubernetes is indeed powerful. However, you might be surprised to see just how d
 
 <br/>
 
-If you run Kubernetes from a public cloud provider, much of that tedius networking stuff is handled for you.  The `Service Type Loadbalancer` gives you a Public IP, DNS record, and TCP loadbalancer with just one command, `kubectl apply -f loadbalancer.yaml`.  I bet you take it for granted.  But this is not the case for on premises clusters!  You, or your networking peers, must provide these. Are you shocked to find out that the Service Type Loadbalancer, the front door to your Cluster, **does not exist at all?**
+If you run Kubernetes from a public cloud provider, much of that tedious networking stuff is handled for you.  The `Service Type Loadbalancer` gives you a Public IP, DNS record, and TCP loadbalancer with just one command, `kubectl apply -f loadbalancer.yaml`.  I bet you take it for granted.  But this is not the case for on premises clusters!  You, or your networking peers, must provide these. Are you shocked to find out that the Service Type Loadbalancer, the front door to your Cluster, **does not exist at all?**
 
 <br/>
 
