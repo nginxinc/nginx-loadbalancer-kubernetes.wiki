@@ -36,7 +36,7 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 ### First, the general architecture of the Solution:
 
-![](https://github.com/nginxinc/nginx-k8s-loadbalancer-internal/blob/main/blog/nkl-blog-diagram-v1.png)
+![](https://github.com/nginxinc/nginx-k8s-loadbalancer-internal/blob/main/docs/media/nkl-blog-diagram-v1.png)
 
 <br/>
 
@@ -52,7 +52,7 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 ### Snapshot of NKL in action:
 
-![](https://github.com/nginxinc/nginx-k8s-loadbalancer-internal/blob/main/blog/nkl-stream-add-loadbalancer.png)
+![](https://github.com/nginxinc/nginx-k8s-loadbalancer-internal/blob/main/docs/media/nkl-stream-add-loadbalancer.png)
 
 - Orange is the Service Type Loadbalancer for nginx-ingress
 - Red is the EXTERNAL-IP info, the NGINX Plus LoadBalancer Servers
