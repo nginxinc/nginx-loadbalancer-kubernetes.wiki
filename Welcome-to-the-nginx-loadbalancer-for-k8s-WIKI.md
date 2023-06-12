@@ -25,7 +25,7 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 <br/>
 
->## We call it NKL, (pronounced nickel), the  NGINX Kubernetes Loadbalancer. Let's take a deeper look.
+>## We call it NLK, (pronounced nickel), the  NGINX Loadbalancer for Kubernetes. Let's take a deeper look.
 
 <br/>
 
@@ -42,15 +42,15 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 ### Here's the generalized flow:
 
-- New NKL Controller is registered with K8s to watch the `nginx-ingress Service`.
-- When NKL is notified of changes, it collects the Worker IPs, and the NodePort TCP port numbers.
-- NKL then sends these IP:ports to NGINX Plus LoadBalancer Server via API, and updates the NGINX Upstream servers `(no reload required!)`
+- New NLK Controller is registered with K8s to watch the `nginx-ingress Service`.
+- When NLK is notified of changes, it collects the Worker IPs, and the NodePort TCP port numbers.
+- NLK then sends these IP:ports to NGINX Plus LoadBalancer Server via API, and updates the NGINX Upstream servers `(no reload required!)`
 - NGINX LoadBalancer Server can now loadbalance traffic to the correct upstream servers, the correct K8s NodePorts.
 - You can add additional NGINX LoadBalancer Servers for high availability (see the docs.)
 
 <br/>
 
-### Snapshot of NKL in action:
+### Snapshot of NLK in action:
 
 ![](https://github.com/nginxinc/nginx-k8s-loadbalancer/blob/main/docs/media/nkl-stream-add-loadbalancer.png)
 
@@ -58,23 +58,23 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 - Red is the EXTERNAL-IP info, the NGINX Plus LoadBalancer Servers
 - Blue is the NodePort mapping 80:32111, with matching NGINX Upstream Servers
 - Indigo is the NodePort mapping 443:32632, with matching NGINX Upstream Servers
-- Green is the log messages from NKL Controller
+- Green is the log messages from NLK Controller
 - Kubernetes Worker Nodes are 10.1.1.8 and 10.1.1.10
 
 <br/>
 
-The NKL Controller's Source Code is available as open source (under the Apache 2.0 license). All the installation instructions are available in this GitHub repo.  We tried to provide all the details you need to deploy and test NKL.
+The NLK Controller's Source Code is available as open source (under the Apache 2.0 license). All the installation instructions are available in this GitHub repo.  We tried to provide all the details you need to deploy and test NLK.
 
-So, if you are frustrated with networking challenges at the edge of your Kubernetes Cluster, take NKL for a spin. Please let us know what you think. We'd really like to how it worked for you and what could be better. Drop us a comment in the repo, or chat with us on the NGINX Community Slack.
+So, if you are frustrated with networking challenges at the edge of your Kubernetes Cluster, take NLK for a spin. Please let us know what you think. We'd really like to how it worked for you and what could be better. Drop us a comment in the repo, or chat with us on the NGINX Community Slack.
 
-- NGINX NKL GitHub Repo:  https://github.com/nginxinc/nginx-k8s-loadbalancer
+- NGINX NLK GitHub Repo:  https://github.com/nginxinc/nginx-k8s-loadbalancer
 - NGINX Community Slack:  https://community.nginx.org/joinslack
 - NGINX.org:  https://nginx.org/<br/>
 
 <br/>
 
-- NKL Introduction
-- Chris Akker, Steve Wagner, May 2023
+- NLK Introduction
+- Chris Akker, Steve Wagner, June 2023
 
 <br/>
 
