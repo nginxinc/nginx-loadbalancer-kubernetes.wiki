@@ -40,7 +40,7 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 ### First, the general architecture of the Solution:
 
-![](https://github.com/nginxinc/nginx-loadbalancer-kubernetes/blob/main/docs/media/nkl-blog-diagram-v1.png)
+![](![](docs/media/nlk-blog-diagram-v1.png))
 
 <br/>
 
