@@ -33,7 +33,7 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 <br/>
 
-![](https://github.com/nginxinc/nginx-k8s-loadbalancer/blob/main/docs/media/nginx-icon.png) | ![](https://github.com/nginxinc/nginx-loadbalancer-kubernetes/blob/main/docs/media/nlk-logo.png) | ![](https://github.com/nginxinc/nginx-k8s-loadbalancer/blob/main/docs/media/kubernetes-icon.png) | ![](https://github.com/nginxinc/nginx-k8s-loadbalancer/blob/main/docs/media/nginx-ingress-icon.png)
+![](https://github.com/nginxinc/nginx-loadbalancer-kubernetes/blob/main/docs/media/nginx-icon.png) | ![](https://github.com/nginxinc/nginx-loadbalancer-kubernetes/blob/main/docs/media/nlk-logo.png) | ![](https://github.com/nginxinc/nginx-loadbalancer-kubernetes/blob/main/docs/media/kubernetes-icon.png) | ![](https://github.com/nginxinc/nginx-loadbalancer-kubernetes/blob/main/docs/media/nginx-ingress-icon.png)
 --- | --- | --- | ---
 
 <br/>
