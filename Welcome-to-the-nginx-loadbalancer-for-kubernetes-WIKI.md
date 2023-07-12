@@ -46,10 +46,10 @@ Here at NGINX, we built a new Kubernetes Controller, which watches the NGINX Ing
 
 ### Here's the generalized flow:
 
-- New NLK Controller is registered with K8s to watch the `nginx-ingress Service`.
+- New NLK Controller is registered with Kubernetes to watch the `nginx-ingress Service`.
 - When NLK is notified of changes, it collects the Worker IPs, and the NodePort TCP port numbers.
 - NLK then sends these IP:ports to NGINX Plus LoadBalancer Server via API, and updates the NGINX Upstream servers `(no reload required!)`
-- NGINX LoadBalancer Server can now loadbalance traffic to the correct upstream servers, the correct K8s NodePorts.
+- NGINX LoadBalancer Server can now loadbalance traffic to the correct upstream servers, the correct Kubernetes NodePorts.
 - You can add additional NGINX LoadBalancer Servers for high availability (see the docs.)
 
 <br/>
@@ -71,7 +71,7 @@ The NLK Controller's Source Code is available as open source (under the Apache 2
 
 So, if you are frustrated with networking challenges at the edge of your Kubernetes Cluster, take NLK for a spin. Please let us know what you think. We'd really like to how it worked for you and what could be better. Drop us a comment in the repo, or chat with us on the NGINX Community Slack.
 
-- NGINX NLK GitHub Repo:  https://github.com/nginxinc/nginx-k8s-loadbalancer
+- NGINX NLK GitHub Repo:  https://github.com/nginxinc/nginx-loadbalancer-kubernetes
 - NGINX Community Slack:  https://community.nginx.org/joinslack
 - NGINX.org:  https://nginx.org/<br/>
 
